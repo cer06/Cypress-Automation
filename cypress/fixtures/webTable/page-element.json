@@ -1,0 +1,15 @@
+{
+  "webTableElements": {
+    "addBtn": "#addNewRecordButton",
+    "firstName": "#firstName",
+    "lastName": "#lastName",
+    "email": "#userEmail",
+    "age": "#age",
+    "salary": "#salary",
+    "department": "#department",
+    "submitBtn": "#submit",
+    "tableRow": "div.rt-td",
+    "editBtn": "span[title='Edit'], button:contains('Edit')",
+    "deleteBtn": "span[title='Delete'], button:contains('Delete')"
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "firstName": "Alice",
+    "lastName": "Smith",
+    "email": "alice.smith@example.com",
+    "age": "29",
+    "salary": "90000",
+    "department": "QA",
+    "departmentUpdate": "Automation"
+}
