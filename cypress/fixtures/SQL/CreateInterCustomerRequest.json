@@ -1,0 +1,39 @@
+{
+  "parties": [
+    {
+      "partyId": "1",
+      "partyType": "Individual",
+      "individual": {
+        "fullName": "Rose Grace Smith",
+        "country": "Sweden",
+        "countryOfBirth": "Sweden",
+        "preferredPronoun": "Her",
+        "languageAbilities": [
+          {
+            "language": "English",
+            "preference": true
+          },
+          {
+            "language": "Spanish",
+            "preference": false
+          }
+        ]
+      }
+    },
+    {
+      "partyId": "4",
+      "partyType": "Organization",
+      "organization": {
+        "organizationName": "Starbucks",
+        "country": "Mexico",
+        "headOffice": true,
+        "languageAbilities": [
+          {
+            "language": "Spanish",
+            "preference": true
+          }
+        ]
+      }
+    }
+  ]
+}

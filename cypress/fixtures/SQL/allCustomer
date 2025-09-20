@@ -1,0 +1,13 @@
+SELECT 
+    c.ID AS Customer_ID,
+    c.Name AS Customer_Name,
+    l.ID AS Language_ID,
+    l.Language AS Language_Name
+FROM 
+    Customer c
+JOIN 
+    Customer_Language cl ON c.ID = cl.Customer_ID
+JOIN 
+    Language l ON cl.Language_ID = l.ID
+ORDER BY 
+    c.ID, l.ID;

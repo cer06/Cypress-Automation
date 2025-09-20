@@ -1,0 +1,10 @@
+SELECT 
+    ID,
+    Type,
+    Name,
+    Country
+FROM 
+    Customer
+WHERE 
+    Country <> 'Canada' 
+    OR Country IS NULL; -- (in case some entries have null)
